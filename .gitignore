@@ -1,0 +1,33 @@
+# Логи и служебные файлы Airflow
+logs/
+plugins/
+airflow.db
+airflow.cfg
+webserver_config.py
+*.pid
+
+# Данные и результаты расчётов
+*.parquet
+*.crc
+_SUCCESS
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Секреты и локальные настройки
+.env
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
