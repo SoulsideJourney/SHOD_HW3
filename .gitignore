@@ -23,9 +23,6 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Секреты и локальные настройки
-.env
-
 # IDE и ОС
 .idea/
 .vscode/

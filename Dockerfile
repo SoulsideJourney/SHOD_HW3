@@ -10,4 +10,4 @@ RUN apt-get update \
 USER airflow
 ENV JAVA_HOME=/usr/lib/jvm/default-java
 
-RUN pip install --no-cache-dir "apache-airflow==${AIRFLOW_VERSION}" pyspark==4.3.0
+RUN pip install --no-cache-dir "apache-airflow==${AIRFLOW_VERSION}" pyspark==4.3.0 "pandas>=2.2.0"
