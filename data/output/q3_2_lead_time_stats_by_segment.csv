@@ -1,0 +1,5 @@
+market_segment,bookings,avg_lead_time,min_lead_time,max_lead_time,stddev_lead_time,median_lead_time
+Corporate,4135,40.28,0,290,39.77,28.0
+Group,2601,70.71,0,365,70.54,48.0
+Offline,6879,40.61,0,365,41.69,28.0
+Online,17554,40.08,0,365,40.74,28.0

@@ -1,0 +1,8 @@
+room_type_id,room_type,avg_nights
+RT01,Standard Single,3.5
+RT02,Standard Double,3.47
+RT03,Superior Double,3.44
+RT04,Family Room,3.5
+RT05,Junior Suite,3.5
+RT06,Suite,3.43
+RT07,Executive Suite,3.5
