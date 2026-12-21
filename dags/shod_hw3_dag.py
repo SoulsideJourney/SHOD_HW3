@@ -407,9 +407,14 @@ def query_6():
     df = spark.read.parquet("/opt/airflow/data/enriched_bookings")
 
     # 6.1. Рассчитать минимальную и максимальную дату в данных.
-    min_date, max_date = df.agg(
-        f.min("checkin_date"), f.max("checkout_date")
-    ).first()
+    date_range_df = df.agg(
+        f.min("checkin_date").alias("min_date"),
+        f.max("checkout_date").alias("max_date"),
+    )
+    save_csv(date_range_df, "q6_1_date_range")
+
+    #min_date,max_date
+    #2022-01-02,2026-12-12
 
     # 6.2. Сгенерировать таблицу, которая будет состоять из всех дат
     # с 2022-01-01 по 2026-12-12.
